@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **cyber-rye/cyber-rye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Hi, I'm Bryce 👋
+
+Full-stack developer with a decade of .NET (C# · MVC · Web API) experience, 
+now building on .NET 8, TypeScript, React, and Go.
